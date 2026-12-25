@@ -20,10 +20,10 @@ function Timeline() {
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Customer Service Assistant 2</h3>
+            <h3 className="vertical-timeline-element-title">Data Analyst</h3>
             <h4 className="vertical-timeline-element-subtitle">Transport for London</h4>
             <p>
-              Customer Support, Problem Solving, Communication Skills
+              Transport Data Analytics, Business Analytics, Reporting 
             </p>
           </VerticalTimelineElement>
           <VerticalTimelineElement
