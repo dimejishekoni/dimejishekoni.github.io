@@ -30,7 +30,7 @@ function Blog() {
             <div className="blog">
                 <a href="https://medium.com/python-in-plain-english/debugging-made-easy-with-snoop-3f0b9e4e106b" target="_blank" rel="noreferrer"><img src={snoop} className="zoom" alt="thumbnail" width="100%"/></a>
                 <a href="https://medium.com/python-in-plain-english/debugging-made-easy-with-snoop-3f0b9e4e106b" target="_blank" rel="noreferrer"><h2>Debugging Made Easy with snoop</h2></a>
-                <p>Debugging is an essential part of programming, and while the classic print statement often gets the job done, it's not always the most efficient or elegant solution. Snoopis a powerful Python library that provides detailed insights into your code's execution with minimal effort. snoop offers an easy, readable way to trace function calls, variable values, and more, making it an excellent tool for debugging.</p>
+                <p>Debugging is an essential part of programming, and while the classic print statement often gets the job done, it's not always the most efficient or elegant solution. Snoop is a powerful Python library that provides detailed insights into your code's execution with minimal effort. snoop offers an easy, readable way to trace function calls, variable values, and more, making it an excellent tool for debugging.</p>
             </div>            
             <div className="blog">
                 <a href="https://medium.com/python-in-plain-english/why-you-should-use-isinstance-over-type-in-python-8096d15e7a43" target="_blank" rel="noreferrer"><img src={isinstance} className="zoom" alt="thumbnail" width="100%"/></a>

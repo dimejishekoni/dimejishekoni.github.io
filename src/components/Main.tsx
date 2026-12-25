@@ -19,7 +19,7 @@ function Main() {
             <a href="https://www.linkedin.com/in/dimeji-shekoni/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1>Oladimeji Shekoni</h1>
-          <p>Data Analyst | Data Scientist</p>
+          <p>Data Analyst & Scientist specialising in Power BI reporting, Python automation, and predictive analytics.</p>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/dimejishekoni" target="_blank" rel="noreferrer"><GitHubIcon/></a>
